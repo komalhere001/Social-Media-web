@@ -1,0 +1,29 @@
+.rightbarFriend{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.rightbarProfileImgContainer{
+    margin-right: 10px;
+    position: relative;
+}
+.rightbarProfileImg{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2.8px solid #a6808c;
+}
+.rightbarOnline{
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background-color: green;
+    top: -2px;
+    right: 0px;
+    position: absolute;
+}
+.rightbarUsername{
+    font-weight: 500;
+}

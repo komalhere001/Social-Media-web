@@ -1,5 +1,5 @@
 .rightbar{
-    flex: 2.5;
+    flex: 3.5;
     background-color: #d6cfcb;
 }
 .rightbarWrapper{
@@ -24,7 +24,7 @@
     border-radius: 10px;
 }
 .rightbarTitle{
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 }
 .rightbarFriendList{
     margin: 0;
